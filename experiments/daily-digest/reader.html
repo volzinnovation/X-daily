@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>X Daily · {{DAY}} · Sample edition</title>
+<style>
+*{box-sizing:border-box}
+:root{--ink:#172333;--accent:#b33618;--line:#c1c6c3;--paper:#fcfaf5}
+body{max-width:1180px;margin:0 auto;padding:24px clamp(16px,5vw,56px);background:var(--paper);color:var(--ink);font:16px/1.53 -apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif}
+header,.meta,.index a,.brand,.controls{display:flex;align-items:center;justify-content:space-between;gap:14px}
+header{border-top:5px solid var(--ink);padding:22px 0}
+h1,h2,.abstract{font-family:Georgia,serif;letter-spacing:-.03em}
+h1{font-size:clamp(54px,8vw,100px);margin:0;line-height:1;letter-spacing:-.068em}
+svg{color:var(--accent);width:clamp(47px,7vw,87px)}
+small,.kicker{color:var(--accent);font-weight:650;font-size:12px;letter-spacing:.11em}
+.side{text-align:right;font-size:15px}
+.meta{border-top:1px solid;border-bottom:1px solid;padding:11px 0;font-size:15px;flex-wrap:wrap}
+.controls{flex-wrap:wrap;gap:10px}
+.controls label{display:flex;align-items:center;gap:9px}
+select{border:1px solid var(--line);font:inherit;color:inherit;background:transparent;padding:9px 5px;min-height:43px;cursor:pointer}
+.metrics{display:flex;flex-wrap:wrap;gap:3px 20px;font-variant-numeric:tabular-nums}
+.metrics span:first-child{color:var(--accent);font-weight:600}
+body.followers .metrics span:first-child,body.time .metrics span:first-child{color:inherit;font-weight:400}
+body.followers .metrics span:last-child{color:var(--accent);font-weight:600}
+.layout{display:grid;grid-template-columns:24% 1fr;gap:8%;align-items:start;padding:36px 0}
+.index{position:sticky;top:24px;align-self:start}
+.index a{text-decoration:none;border-bottom:1px solid var(--line);font-size:15px;padding:12px 0}
+a{color:inherit;text-underline-offset:.2em}
+a:hover,summary:hover{color:var(--accent)}
+.index a b{font-variant-numeric:tabular-nums;color:var(--accent)}
+button{border:1px solid var(--ink);font:inherit;color:inherit;background:transparent;padding:9px 13px;cursor:pointer}
+button:hover{background:#e8e4da}
+.coverage{margin:24px 0 16px;font-size:14px}
+summary{cursor:pointer;font-weight:600;min-height:32px}
+h2{font-weight:500;line-height:1.04;font-size:clamp(38px,5vw,62px);margin:7px 0 14px}
+.abstract{font-size:clamp(21px,2.1vw,27px);line-height:1.36;letter-spacing:-.015em;margin:0 0 26px}
+.source{font:600 14px system-ui;color:var(--accent);text-decoration:none;vertical-align:super}
+ol{padding-left:28px;margin:0;font-size:16px}
+li{border-top:1px solid var(--line);padding:16px 0 16px 6px;overflow-wrap:anywhere;scroll-margin-top:12px}
+li::marker{font-size:14px;color:var(--accent);font-variant-numeric:tabular-nums}
+li div{font-size:14px;color:#495768}
+li b{color:var(--ink)}
+time{float:right;font-variant-numeric:tabular-nums}
+li p{margin:6px 0;white-space:pre-wrap}
+section{margin-bottom:40px;padding-bottom:24px;border-bottom:2px solid;scroll-margin-top:24px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}li:target{background:#f8ecd5}
+footer,.note{font-size:14px;color:#495768}
+footer{padding-bottom:30px}
+[hidden]{display:none}
+@media(max-width:735px){
+ header,.meta{display:block}.side{text-align:left;margin-top:16px}.brand{justify-content:flex-start}.layout{display:block;padding:18px 0}
+ .index{position:static;margin-bottom:32px}.index a{padding:9px 0}.controls{margin-top:11px}.coverage{margin:16px 0}
+ .note{margin:10px 0}.controls{justify-content:flex-start}li div{font-size:13px}ol{padding-left:22px}li{padding-left:2px}
+}
+@media print{body{padding:0}.layout{display:block}.controls,.index nav{display:none}.index{position:static}section{break-before:auto}li{break-inside:avoid}}
+</style>
+<header id="top"><div class="brand">
+<svg viewBox="0 0 88 84" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true">
+<path d="M2 52h84M8 62h72M17 72h54M31 81h26M44 3v15M10 19l11 12M78 19 67 31M26 7l6 14M62 7l-6 14M1 34l14 7M87 34l-14 7"/>
+<path stroke="none" fill="currentColor" d="M22 49a22 22 0 0 1 44 0z"/></svg><h1>X Daily</h1></div>
+<div class="side"><div class="kicker">SYNTHETIC EDITION</div><b>{{DAY}}</b><br>07:00 next morning · Berlin</div></header>
+<div class="meta"><div><b>{{COUNT}} posts</b> · {{TOPICS}} topics · {{COVERED}}</div>
+<div class="controls"><label id="sort-label" hidden>Rank by
+<select id="sort"><option value="likes">Likes, then followers</option><option value="followers">Followers, then likes</option><option value="time">Oldest first</option></select>
+</label><button id="mode" hidden>Summaries only</button></div></div>
+<div class="layout"><aside class="index"><small>IN THIS ISSUE</small><nav aria-label="Topics">{{LIST}}</nav>
+<details class="coverage" open><summary>{{STATUS}}</summary>{{DETAIL}}</details>
+<p class="note" id="rule" aria-live="polite">Most likes first. The author with more followers wins a tie. Each topic ranks by its top post.</p>
+<p class="note">Summaries follow the timeline. Select a reference to see the post.</p></aside>
+<main>{{BODY}}</main></div>
+<footer><a href="#top">Back to the index</a> · {{HOURS}}-hour sample day · Fictional posts and handles · No live connection</footer>
+<script>
+const toggle=document.querySelector('#mode'), lists=[...document.querySelectorAll('main details')];
+const sort=document.querySelector('#sort'), main=document.querySelector('main'), nav=document.querySelector('nav');
+const links=new Map([...nav.querySelectorAll('a')].map(a=>[a.hash.slice(1),a]));
+const notes={
+ likes:'Most likes first. The author with more followers wins a tie. Each topic ranks by its top post.',
+ followers:'Most followers first. More likes break a tie. Each topic ranks by its top post.',
+ time:'Oldest posts first. Each topic ranks by its first report.'
+};
+document.querySelector('#sort-label').hidden=!lists.length;
+function rank(){
+ const mode=sort.value;
+ document.body.className=mode;
+ document.querySelector('#rule').textContent=notes[mode];
+ const sections=[...main.querySelectorAll('section')];
+ const score=el=>Number(el.dataset[mode]);
+ for(const section of sections){
+   const list=section.querySelector('ol');
+   const posts=[...list.children].sort((a,b)=>score(a)-score(b));
+   const indices=new Map();
+   posts.forEach((post,i)=>{list.append(post);indices.set(post.id,i+1)});
+   section.querySelectorAll('a.source').forEach(a=>{
+     const n=indices.get(a.hash.slice(1));
+     a.textContent='['+n+']';
+     a.setAttribute('aria-label','Source '+n);
+   });
+ }
+ sections.sort((a,b)=>score(a.querySelector('li'))-score(b.querySelector('li')));
+ sections.forEach((s,i)=>{
+   s.querySelector('small span').textContent=String(i+1).padStart(2,'0');
+   main.append(s);nav.append(links.get(s.id));
+ });
+}
+sort.addEventListener('change',rank);
+window.addEventListener('pageshow',()=>{if(sort.value!=='likes'||document.body.className) rank()});
+const label=()=>toggle.textContent=lists.some(d=>d.open)?'Summaries only':'Show all posts';
+toggle.hidden=!lists.length;
+toggle.addEventListener('click',()=>{const show=!lists.some(d=>d.open);lists.forEach(d=>d.open=show);label()});
+lists.forEach(d=>d.addEventListener('toggle',label));
+document.querySelectorAll('.source').forEach(a=>a.addEventListener('click',()=>{
+  const post=document.getElementById(a.hash.slice(1));post.closest('details').open=true;post.focus();
+}));
+window.addEventListener('beforeprint',()=>lists.forEach(d=>{d.dataset.old=String(d.open);d.open=true}));
+window.addEventListener('afterprint',()=>lists.forEach(d=>d.open=d.dataset.old==='true'));
+</script></html>
