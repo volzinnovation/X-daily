@@ -1,0 +1,223 @@
+{
+  "synthetic": true,
+  "day": "2026-12-26",
+  "following_complete": true,
+  "accounts": [
+    {
+      "handle": "river_watch",
+      "status": "ok",
+      "followers": 51200,
+      "posts": [
+        {
+          "id": "p01",
+          "at": "2026-12-26T06:10:00+01:00",
+          "kind": "post",
+          "text": "The Rhine ferry suspended crossings in thick fog. The next update is due at noon.",
+          "likes": 312
+        },
+        {
+          "id": "p10",
+          "at": "2026-12-26T12:00:00+01:00",
+          "kind": "post",
+          "text": "The Rhine ferry remains at the landing. A test crossing is planned once visibility improves.",
+          "likes": 133
+        },
+        {
+          "id": "p17",
+          "at": "2026-12-25T23:59:00+01:00",
+          "kind": "post",
+          "text": "Yesterday the Rhine ferry ran on time.",
+          "likes": 62
+        },
+        {
+          "id": "p01",
+          "at": "2026-12-26T06:10:00+01:00",
+          "kind": "post",
+          "text": "The Rhine ferry suspended crossings in thick fog. The next update is due at noon.",
+          "likes": 312
+        }
+      ]
+    },
+    {
+      "handle": "charge_lab",
+      "status": "ok",
+      "followers": 11950,
+      "posts": [
+        {
+          "id": "p02",
+          "at": "2026-12-26T07:05:00+01:00",
+          "kind": "post",
+          "text": "The depot tariff drops from 44 to 36 cents per kWh overnight. The trial starts Monday.",
+          "likes": 186
+        },
+        {
+          "id": "p15",
+          "at": "2026-12-26T16:14:00+01:00",
+          "kind": "reply",
+          "text": "The depot tariff has a 50 kWh nightly cap per vehicle. The standard price applies above that limit.",
+          "likes": 83
+        }
+      ]
+    },
+    {
+      "handle": "campus_lens",
+      "status": "ok",
+      "followers": 14300,
+      "posts": [
+        {
+          "id": "p03",
+          "at": "2026-12-26T07:19:00+01:00",
+          "kind": "post",
+          "text": "The rover challenge opens today with 32 matched pairs of street scenes. Teams have until Friday to submit.",
+          "likes": 109
+        },
+        {
+          "id": "p13",
+          "at": "2026-12-26T14:09:00+01:00",
+          "kind": "quote",
+          "text": "Sixteen rover challenge pairs show identical pixels but opposite road conditions. When evidence runs out, teams may abstain.",
+          "likes": 148
+        }
+      ]
+    },
+    {
+      "handle": "city_plate",
+      "status": "ok",
+      "followers": 22600,
+      "posts": [
+        {
+          "id": "p04",
+          "at": "2026-12-26T08:02:00+01:00",
+          "kind": "post",
+          "text": "The museum archive added 48 glass negatives of the station. Twelve still have no verified date.",
+          "likes": 164
+        },
+        {
+          "id": "p11",
+          "at": "2026-12-26T12:25:00+01:00",
+          "kind": "reply",
+          "text": "Curators withdrew both disputed dates from the museum archive pending review. The images remain available.",
+          "likes": 91
+        }
+      ]
+    },
+    {
+      "handle": "west_bank",
+      "status": "ok",
+      "followers": 1120,
+      "posts": [
+        {
+          "id": "p05",
+          "at": "2026-12-26T08:22:00+01:00",
+          "kind": "reply",
+          "text": "Two empty buses are waiting for the Rhine ferry near the landing. The staffed café is open.",
+          "likes": 18
+        }
+      ]
+    },
+    {
+      "handle": "grid_notes",
+      "status": "ok",
+      "followers": 27300,
+      "posts": [
+        {
+          "id": "p06",
+          "at": "2026-12-26T08:47:00+01:00",
+          "kind": "quote",
+          "text": "The depot tariff only covers the hours from 22:00 to 06:00. Daytime charging is unchanged.",
+          "likes": 186
+        }
+      ]
+    },
+    {
+      "handle": "studio_17",
+      "status": "ok",
+      "followers": 2840,
+      "posts": [
+        {
+          "id": "p07",
+          "at": "2026-12-26T09:11:00+01:00",
+          "kind": "reply",
+          "text": "The museum archive labels two images as 1914, but the clock tower was built later. I sent the catalogue numbers to the curators.",
+          "likes": 77
+        }
+      ]
+    },
+    {
+      "handle": "driver_club",
+      "status": "ok",
+      "followers": 5620,
+      "posts": [
+        {
+          "id": "p08",
+          "at": "2026-12-26T10:52:00+01:00",
+          "kind": "repost",
+          "text": "The depot tariff drops from 44 to 36 cents per kWh overnight. The trial starts Monday.",
+          "likes": 0
+        },
+        {
+          "id": "p16",
+          "at": "2026-12-26T17:00:00+01:00",
+          "kind": "repost",
+          "text": "The depot tariff has a 50 kWh nightly cap per vehicle. The standard price applies above that limit.",
+          "likes": 0
+        }
+      ]
+    },
+    {
+      "handle": "signal_group",
+      "status": "ok",
+      "followers": 1890,
+      "posts": [
+        {
+          "id": "p09",
+          "at": "2026-12-26T11:08:00+01:00",
+          "kind": "reply",
+          "text": "Our first rover challenge entry missed a barrier behind a parked van. We are testing a second viewpoint.",
+          "likes": 29
+        }
+      ]
+    },
+    {
+      "handle": "gardeners",
+      "status": "ok",
+      "followers": 760,
+      "posts": [
+        {
+          "id": "p12",
+          "at": "2026-12-26T13:21:00+01:00",
+          "kind": "post",
+          "text": "The winter seed exchange needs two more volunteers on Saturday. Sorting starts at nine.",
+          "likes": 23
+        },
+        {
+          "id": "p18",
+          "at": "2026-12-27T00:00:00+01:00",
+          "kind": "post",
+          "text": "After the cutoff, a new meeting was added.",
+          "likes": 4
+        }
+      ]
+    },
+    {
+      "handle": "last_crossing",
+      "status": "ok",
+      "followers": 8650,
+      "posts": [
+        {
+          "id": "p14",
+          "at": "2026-12-26T14:56:00+01:00",
+          "kind": "post",
+          "text": "The Rhine ferry resumed passenger service at 14:45. Cars will have to wait until the evening inspection.",
+          "likes": 694
+        }
+      ]
+    },
+    {
+      "handle": "quiet_studio",
+      "status": "ok",
+      "followers": 1470,
+      "posts": []
+    }
+  ]
+}
