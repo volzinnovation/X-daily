@@ -6,6 +6,10 @@ An automated Chrome extension to "read" X (formerly Twitter) for you. X-Daily us
 
 This project is currently under active development. Features and APIs are subject to change.
 
+## Daily digest with Grok Bot
+
+The [Grok Bot setup guide and copyable prompt](docs/grok-bot.md) walk you through a private, 20-account pilot and a daily 07:00 Berlin briefing using public X search. Check your subscription and spending limits first. This option runs in Grok Bot and requires no Chrome extension or API keys.
+
 ## Features
 
 - **No Login Required**: Uses your existing X.com session - just log in to X.com in your browser!
